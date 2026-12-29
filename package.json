@@ -1,0 +1,11 @@
+{
+  "name": "earth-and-sun",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive day/night and seasons explainer for kids aged 6-8",
+  "scripts": {
+    "vendor": "node tools/vendor.mjs",
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {"@fontsource-variable/baloo-2":"^6.0.1","esbuild":"^0.28.2","three":"^0.188.0","topojson-client":"^3.1.0","world-atlas":"^2.0.2"}
+}
