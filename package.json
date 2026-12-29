@@ -2,6 +2,7 @@
   "name": "earth-and-sun",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Interactive day/night and seasons explainer for kids aged 6-8",
   "scripts": {
     "vendor": "node tools/vendor.mjs",
